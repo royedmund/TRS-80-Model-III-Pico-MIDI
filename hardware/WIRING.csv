@@ -1,0 +1,117 @@
+Net,Endpoint 1,Hole 1,Endpoint 2,Hole 2,Instruction
+3V3,U2.20,A:f13,A rail 3V3,rail,Use a free hole on the same strip as the component lead
+3V3,U4.5,A:h20,A rail 3V3,rail,Use a free hole on the same strip as the component lead
+3V3,U3.2,A:f24,A rail 3V3,rail,Use a free hole on the same strip as the component lead
+3V3,U3.10,A:e27,A rail 3V3,rail,Use a free hole on the same strip as the component lead
+3V3,U3.13,A:e24,A rail 3V3,rail,Use a free hole on the same strip as the component lead
+3V3,U3.14,A:e23,A rail 3V3,rail,Use a free hole on the same strip as the component lead
+3V3,U1.36,B:c8,B rail 3V3,rail,Use a free hole on the same strip as the component lead
+3V3,U7.5,B:h44,B rail 3V3,rail,Use a free hole on the same strip as the component lead
+3V3,R6.2,A:a22,A rail 3V3,rail,Use a free hole on the same strip as the component lead
+3V3,R11.2,B:a43,B rail 3V3,rail,Use a free hole on the same strip as the component lead
+3V3,R12.2,A:j49,A rail 3V3,rail,Use a free hole on the same strip as the component lead
+5V,U5.14,A:e34,A rail 5V,rail,Use a free hole on the same strip as the component lead
+5V,U1.40,B:c4,B rail 5V,rail,Use a free hole on the same strip as the component lead
+5V,U6.4,B:f34,B rail 5V,rail,Use a free hole on the same strip as the component lead
+5V,U6.10,B:e35,B rail 5V,rail,Use a free hole on the same strip as the component lead
+5V,U6.13,B:e32,B rail 5V,rail,Use a free hole on the same strip as the component lead
+5V,U6.14,B:e31,B rail 5V,rail,Use a free hole on the same strip as the component lead
+5V,U8.7,B:e51,B rail 5V,rail,Use a free hole on the same strip as the component lead
+5V,U8.8,B:e50,B rail 5V,rail,Use a free hole on the same strip as the component lead
+5V,R1.1,B:a25,B rail 5V,rail,Use a free hole on the same strip as the component lead
+5V,R5.1,B:a46,B rail 5V,rail,Use a free hole on the same strip as the component lead
+BUSY,U5.3,A:f36,J1.21,A:b55,Jumper between free holes on the specified strips
+BUSY_Q,U3.5,A:f27,U5.2,A:f35,Jumper between free holes on the specified strips
+BUSY_Q,U3.5,A:f27,U1.14,B:h17,Jumper between free holes on the specified strips
+CLK,U2.11,A:f4,U4.4,A:h19,Jumper between free holes on the specified strips
+CLK,U2.11,A:f4,U3.3,A:f25,Jumper between free holes on the specified strips
+CLR,U3.1,A:f23,U1.15,B:h18,Jumper between free holes on the specified strips
+CLR,U3.1,A:f23,R6.1,A:a20,Jumper between free holes on the specified strips
+D0,U2.2,A:e12,J1.3,A:b47,Jumper between free holes on the specified strips
+D1,U2.3,A:e11,J1.5,A:b48,Jumper between free holes on the specified strips
+D2,U2.4,A:e10,J1.7,A:b49,Jumper between free holes on the specified strips
+D3,U2.5,A:e9,J1.9,A:b50,Jumper between free holes on the specified strips
+D4,U2.6,A:e8,J1.11,A:b51,Jumper between free holes on the specified strips
+D5,U2.7,A:e7,J1.13,A:b52,Jumper between free holes on the specified strips
+D6,U2.8,A:e6,J1.15,A:b53,Jumper between free holes on the specified strips
+D7,U2.9,A:e5,J1.17,A:b54,Jumper between free holes on the specified strips
+FAULT,U5.11,A:e37,J1.28,A:b58,Jumper between free holes on the specified strips
+GND,U2.1,A:e13,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U2.10,A:e4,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U4.3,A:h18,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U3.7,A:f29,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U3.11,A:e26,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U3.12,A:e25,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U5.1,A:f34,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U5.4,A:f37,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U5.7,A:f40,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U5.10,A:e38,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U5.13,A:e35,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,J1.2,A:b59,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U1.3,B:h6,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U1.8,B:h11,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U1.13,B:h16,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U1.18,B:h21,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U1.23,B:c21,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U1.28,B:c16,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U1.33,B:c11,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U1.38,B:c6,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U6.1,B:f31,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U6.5,B:f35,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U6.7,B:f37,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U6.9,B:e36,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U6.12,B:e33,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U7.3,B:h42,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,U8.5,B:e53,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,J3.2,B:b59,B rail GND,rail,Use a free hole on the same strip as the component lead
+GND,LED1.2,A:a19,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,R7.2,A:j45,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,R8.2,A:a32,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,R9.2,A:j32,A rail GND,rail,Use a free hole on the same strip as the component lead
+GND,R10.2,A:a44,A rail GND,rail,Use a free hole on the same strip as the component lead
+IN4,J4.4,B:i57,R3.1,B:j46,Jumper between free holes on the specified strips
+ISO_A,U8.2,B:f51,R3.2,B:j49,Jumper between free holes on the specified strips
+ISO_A,U8.2,B:f51,D1.2,B:j56,Jumper between free holes on the specified strips
+ISO_K,U8.3,B:f52,J4.5,B:i58,Jumper between free holes on the specified strips
+ISO_K,U8.3,B:f52,D1.1,B:j54,Jumper between free holes on the specified strips
+LED_A,R4.2,A:a17,LED1.1,A:a18,Jumper between free holes on the specified strips
+LED_DRV,U1.21,B:c23,R4.1,A:a14,Jumper between free holes on the specified strips
+OUT4,J3.4,B:b57,R1.2,B:a28,Jumper between free holes on the specified strips
+OUT5,J3.5,B:b58,R2.2,B:j28,Jumper between free holes on the specified strips
+PAPER,U5.6,A:f39,J1.23,A:b56,Jumper between free holes on the specified strips
+PRE,U3.4,A:f26,U1.16,B:h19,Jumper between free holes on the specified strips
+PRE,U3.4,A:f26,R7.1,A:j43,Jumper between free holes on the specified strips
+Q0,U2.19,A:f12,U1.4,B:h7,Jumper between free holes on the specified strips
+Q1,U2.18,A:f11,U1.5,B:h8,Jumper between free holes on the specified strips
+Q2,U2.17,A:f10,U1.6,B:h9,Jumper between free holes on the specified strips
+Q3,U2.16,A:f9,U1.7,B:h10,Jumper between free holes on the specified strips
+Q4,U2.15,A:f8,U1.9,B:h12,Jumper between free holes on the specified strips
+Q5,U2.14,A:f7,U1.10,B:h13,Jumper between free holes on the specified strips
+Q6,U2.13,A:f6,U1.11,B:h14,Jumper between free holes on the specified strips
+Q7,U2.12,A:f5,U1.12,B:h15,Jumper between free holes on the specified strips
+RET0,U5.5,A:f38,U1.17,B:h20,Jumper between free holes on the specified strips
+RET0,U5.5,A:f38,R8.1,A:a30,Jumper between free holes on the specified strips
+RET1,U5.9,A:e39,U1.19,B:h22,Jumper between free holes on the specified strips
+RET1,U5.9,A:e39,R9.1,A:j30,Jumper between free holes on the specified strips
+RX3,U1.2,B:h5,U7.4,B:h43,Jumper between free holes on the specified strips
+RX5,U7.2,B:h41,U8.6,B:e52,Jumper between free holes on the specified strips
+RX5,U7.2,B:h41,R5.2,B:a49,Jumper between free holes on the specified strips
+SELECT,U5.8,A:e40,J1.25,A:b57,Jumper between free holes on the specified strips
+STROBE,U4.2,A:h17,J1.1,A:b46,Jumper between free holes on the specified strips
+STROBE,U4.2,A:h17,R12.1,A:j46,Jumper between free holes on the specified strips
+TX3,U1.1,B:h4,U6.2,B:f32,Jumper between free holes on the specified strips
+TX3,U1.1,B:h4,R11.1,B:a40,Jumper between free holes on the specified strips
+TX5,U6.3,B:f33,R2.1,B:j25,Jumper between free holes on the specified strips
+VALID,U5.12,A:e36,U1.20,B:h23,Jumper between free holes on the specified strips
+VALID,U5.12,A:e36,R10.1,A:a41,Jumper between free holes on the specified strips
+C1,U2.20,A:f13,U2.10,A:e4,Install 100nF capacitor between these strips; not a jumper
+C2,U3.14,A:e23,U3.7,A:f29,Install 100nF capacitor between these strips; not a jumper
+C3,U4.5,A:h20,U4.3,A:h18,Install 100nF capacitor between these strips; not a jumper
+C4,U5.14,A:e34,U5.7,A:f40,Install 100nF capacitor between these strips; not a jumper
+C5,U6.14,B:e31,U6.7,B:f37,Install 100nF capacitor between these strips; not a jumper
+C6,U7.5,B:h44,U7.3,B:h42,Install 100nF capacitor between these strips; not a jumper
+C7,U8.8,B:e50,U8.5,B:e53,Install 100nF capacitor between these strips; not a jumper
+5V,A +5V rail,,B +5V rail,,Link rails and bridge any split
+3V3,A +3V3 rail,,B +3V3 rail,,Link rails and bridge any split
+GND,A all GND rails,,B all GND rails,,Link all ground rails and bridge any split
+GND,J1 ground contacts,,A GND rail,,Connect all documented ground contacts with ribbon breakout
